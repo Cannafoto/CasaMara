@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Casa Mara</title>
+  
+  <!-- Ícono oficial para iPhone / Safari y Android (Agregar a inicio) -->
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/MK1df9dV/Whats-App-Image-2026-12-01-at-4-36-32-PM.jpg">
+  <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/MK1df9dV/Whats-App-Image-2026-12-01-at-4-36-32-PM.jpg">
+  
+  <!-- Configuración de App Pantalla Completa en iOS -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Casa Mara">
+
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #FAF9F6; }
+    iframe { width: 100%; height: 100%; border: none; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" allow="clipboard-read; clipboard-write"></iframe>
+
+  <script>
+    // Pega aquí tu enlace largo de Google Apps Script (el que termina en /exec)
+    var urlGoogleScript = "https://script.google.com/macros/s/AKfycbwQ5RGdoB-3FRqKF0FCVTFAtl78Br-Y-8uWxi_ANoxHQzdFdqUoFg81cZAGM1jQeuxQ/exec";
+    
+    // Pasa automáticamente cualquier parámetro de la URL hacia tu app de Google
+    var parametros = window.location.search;
+    document.getElementById("appFrame").src = urlGoogleScript + parametros;
+  </script>
+</body>
+</html>
