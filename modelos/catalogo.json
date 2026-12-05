@@ -1,0 +1,132 @@
+[
+  {
+    "id": "00.2.1.Perfiles.Gola.Melamina.x1.(rev1)",
+    "nombre": "00.2.1.Perfiles.Gola.Melamina.x1.(rev1)",
+    "archivo": "./modelos/00.2.1.Perfiles.Gola.Melamina.x1.(rev1).glb"
+  },
+  {
+    "id": "00PI_1.0_Panel_(rev2)",
+    "nombre": "00PI 1.0 Panel (rev2)",
+    "archivo": "./modelos/00PI_1.0_Panel_(rev2).glb"
+  },
+  {
+    "id": "01.1.0.Mod_Bajo..(rev2)",
+    "nombre": "01.1.0.Mod Bajo..(rev2)",
+    "archivo": "./modelos/01.1.0.Mod_Bajo..(rev2).glb"
+  },
+  {
+    "id": "01.1.1.Mod_Bajo.Repisas.1BL.(rev2)",
+    "nombre": "01.1.1.Mod Bajo.Repisas.1BL.(rev2)",
+    "archivo": "./modelos/01.1.1.Mod_Bajo.Repisas.1BL.(rev2).glb"
+  },
+  {
+    "id": "01.2.1.1.Mod_Bajo.ESQ.Repisas.Ptas_Batientes.(rev2)",
+    "nombre": "01.2.1.1.Mod Bajo.ESQ.Repisas.Ptas Batientes.(rev2)",
+    "archivo": "./modelos/01.2.1.1.Mod_Bajo.ESQ.Repisas.Ptas_Batientes.(rev2).glb"
+  },
+  {
+    "id": "01.4.0.Mod_Torre.Alacena.(rev2)",
+    "nombre": "01.4.0.Mod Torre.Alacena.(rev2)",
+    "archivo": "./modelos/01.4.0.Mod_Torre.Alacena.(rev2).glb"
+  },
+  {
+    "id": "02.1.1.Mod_Alto.Repisas.(rev2)",
+    "nombre": "02.1.1.Mod Alto.Repisas.(rev2)",
+    "archivo": "./modelos/02.1.1.Mod_Alto.Repisas.(rev2).glb"
+  },
+  {
+    "id": "02.2.0.1.Mod_Alto.ESQ.Ptas_Batientes.(rev2)",
+    "nombre": "02.2.0.1.Mod Alto.ESQ.Ptas Batientes.(rev2)",
+    "archivo": "./modelos/02.2.0.1.Mod_Alto.ESQ.Ptas_Batientes.(rev2).glb"
+  },
+  {
+    "id": "03.1.1.ST.Cajon.Melamina.xN.(rev1)",
+    "nombre": "03.1.1.ST.Cajon.Melamina.xN.(rev1)",
+    "archivo": "./modelos/03.1.1.ST.Cajon.Melamina.xN.(rev1).glb"
+  },
+  {
+    "id": "03.1.3.ST.Cajon.Melamina.x3.(rev1)",
+    "nombre": "03.1.3.ST.Cajon.Melamina.x3.(rev1)",
+    "archivo": "./modelos/03.1.3.ST.Cajon.Melamina.x3.(rev1).glb"
+  },
+  {
+    "id": "03.5.4.ST.Cajon.Especiero.Melamina.(rev1)",
+    "nombre": "03.5.4.ST.Cajon.Especiero.Melamina.(rev1)",
+    "archivo": "./modelos/03.5.4.ST.Cajon.Especiero.Melamina.(rev1).glb"
+  },
+  {
+    "id": "04.1.0.Puertas.Batientes.Mb.(rev1)",
+    "nombre": "04.1.0.Puertas.Batientes.Mb.(rev1)",
+    "archivo": "./modelos/04.1.0.Puertas.Batientes.Mb.(rev1).glb"
+  },
+  {
+    "id": "04.6.0.Puertas.Batientes.Ma.(rev1)",
+    "nombre": "04.6.0.Puertas.Batientes.Ma.(rev1)",
+    "archivo": "./modelos/04.6.0.Puertas.Batientes.Ma.(rev1).glb"
+  },
+  {
+    "id": "04.9.0.Puertas.Panoramica.Ma.(rev1)",
+    "nombre": "04.9.0.Puertas.Panoramica.Ma.(rev1)",
+    "archivo": "./modelos/04.9.0.Puertas.Panoramica.Ma.(rev1).glb"
+  },
+  {
+    "id": "04.9.1.Puertas.Panoramica.Mel.1Pz.Vid.Ma.(rev1)",
+    "nombre": "04.9.1.Puertas.Panoramica.Mel.1Pz.Vid.Ma.(rev1)",
+    "archivo": "./modelos/04.9.1.Puertas.Panoramica.Mel.1Pz.Vid.Ma.(rev1).glb"
+  },
+  {
+    "id": "08_2.4_REPISAS_BL X4_MT_Gen II (rev1)",
+    "nombre": "08 2.4 REPISAS BL X4 MT Gen II (rev1)",
+    "archivo": "./modelos/08_2.4_REPISAS_BL X4_MT_Gen II (rev1).glb"
+  },
+  {
+    "id": "15_Perfil Gola L",
+    "nombre": "15 Perfil Gola L",
+    "archivo": "./modelos/15_Perfil Gola L.glb"
+  },
+  {
+    "id": "16_Perfil Gola C",
+    "nombre": "16 Perfil Gola C",
+    "archivo": "./modelos/16_Perfil Gola C.glb"
+  },
+  {
+    "id": "20.3.0.Repisas..BLx1.(rev1)",
+    "nombre": "20.3.0.Repisas..BLx1.(rev1)",
+    "archivo": "./modelos/20.3.0.Repisas..BLx1.(rev1).glb"
+  },
+  {
+    "id": "MODELO COCINA #1 TERMINADO",
+    "nombre": "MODELO COCINA #1 TERMINADO",
+    "archivo": "./modelos/MODELO COCINA #1 TERMINADO.glb"
+  },
+  {
+    "id": "MODELO COCINA #1",
+    "nombre": "MODELO COCINA #1",
+    "archivo": "./modelos/MODELO COCINA #1.glb"
+  },
+  {
+    "id": "MODELO COCINA #2",
+    "nombre": "MODELO COCINA #2",
+    "archivo": "./modelos/MODELO COCINA #2.glb"
+  },
+  {
+    "id": "MODELO COCINA #3",
+    "nombre": "MODELO COCINA #3",
+    "archivo": "./modelos/MODELO COCINA #3.glb"
+  },
+  {
+    "id": "MODELO COCINA #4 TERMINADO",
+    "nombre": "MODELO COCINA #4 TERMINADO",
+    "archivo": "./modelos/MODELO COCINA #4 TERMINADO.glb"
+  },
+  {
+    "id": "MODELO COCINA #4",
+    "nombre": "MODELO COCINA #4",
+    "archivo": "./modelos/MODELO COCINA #4.glb"
+  },
+  {
+    "id": "MODELO COCINA #5",
+    "nombre": "MODELO COCINA #5",
+    "archivo": "./modelos/MODELO COCINA #5.glb"
+  }
+]
